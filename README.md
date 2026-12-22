@@ -9,6 +9,10 @@ Testing local AI agents and open-source models on a 16GB GPU. Real runs, real nu
 - Open-source model evaluation: speed, VRAM, failure modes
 - Agent skills and tooling
 
+## Projects
+
+- [llama-receipt](https://github.com/Jwto826/llama-receipt) — turn `llama-bench` output into a checkable benchmark receipt: model SHA-256, GGUF facts, build, GPU/driver, flags, context depth, spread — and check whether two runs are comparable. Zero-dependency Python CLI.
+
 ## Elsewhere
 
 - X: [@jwtofxg1](https://x.com/jwtofxg1) — test results and teardown notes
